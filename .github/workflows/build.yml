@@ -9,7 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.10.2' }
-      - run: unzip JarvisLauncher.zip && cd JarvisLauncher && gradle assembleDebug
+      - run: unzip *1*.zip && cd JarvisLauncher && gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: JarvisLauncher-apk
